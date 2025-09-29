@@ -1,0 +1,25 @@
+package com.seriousgame.sleepmypet.data.model
+
+data class UserPreferences(
+    val consecutiveDays: Int = 0,
+    val coins: Int = 500,
+    val isDogUnlocked: Boolean = true,
+    val isCatUnlocked: Boolean = true,
+    val isParrotUnlocked: Boolean = true,
+    val dogExperience: Int = 0,
+    val catExperience: Int = 0,
+    val rabbitExperience: Int = 0,
+    val dogLv: Int = 0,
+    val catLv: Int = 0,
+    val rabbitLv: Int = 0,
+    val maxSleepTimeHours: Int = 1,
+    val totalSleepTime : Long = 0,
+    val volume : Float,
+    val existingBad : Boolean = false,
+    val existingDesk : Boolean = false,
+    val existingCloset : Boolean = false,
+    val isTodaySuccess : Boolean = false,
+    val todayFirstEnter : Boolean = false,
+    val lastEnterDate : String = "",
+    val yesterdaySuccess : Boolean = false,
+)

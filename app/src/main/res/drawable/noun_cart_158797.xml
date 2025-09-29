@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="125dp"
+    android:viewportWidth="100"
+    android:viewportHeight="125">
+  <path
+      android:fillColor="#FF000000"
+      android:pathData="M33.83,28.43v-5.39h-5.4v-5.4h-16.18v5.4h10.79v5.39h5.39v37.75h5.4v-5.39h43.14v-5.4h5.39V50h5.4V28.43H33.83zM82.36,44.61h-5.39V50h-5.39v5.39h-37.75V33.82h48.53V44.61zM23.03,66.18h5.39v5.39h48.54v-5.39h5.39v10.78h-5.39v5.4h-10.79v-5.4h-21.57v5.4h-10.78v-5.4h-10.79V66.18z"/>
+</vector>
